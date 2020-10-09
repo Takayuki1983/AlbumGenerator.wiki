@@ -1,3 +1,3 @@
-Welcome to the AlbumGenerator wiki!
-<img src="***画像のURL***" width="***サイズ***">
+Welcome to the AlbumGenerator wiki!<br>
+<img src="https://github.com/Takayuki1983/AlbumGenerator/blob/main/img_goods_album-fine.jpg" width="500"><br>
 スタジオにて提供するアルバムのレイアウト作業を自動化し、入稿データの形式にして出力するツールです。
